@@ -88,7 +88,7 @@ c0ffee1                2022        initial commit     probably a /hello command
 ## Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ItsJxsper&show_icons=true&hide_border=false&bg_color=17120F&title_color=E2733A&text_color=EDE3D3&icon_color=A3B565&border_color=3D3027&count_private=true" alt="GitHub stats" />
+  <img height="165" src="assets/stats.svg" alt="GitHub stats incl. private contributions" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsJxsper&layout=compact&hide_border=false&bg_color=17120F&title_color=E2733A&text_color=EDE3D3&border_color=3D3027" alt="Top languages" />
 </p>
 
