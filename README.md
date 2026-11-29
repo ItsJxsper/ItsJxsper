@@ -72,7 +72,6 @@ BUILD SUCCESSFUL in 4s
 | **Auction House** | Cross-server market with auctions and player shops. Spring Boot microservice plus Paper plugin. *In development.* | Spring Boot · Paper |
 | **Economy Backend** | Economy service from the SkyEpoke days, now the base layer for the auction house. *Private.* | Spring Boot · Redis · PostgreSQL |
 | **Seedstone** | Java-only OneBlock network I co-own: own core plugin with Adventure translations, GUI framework and plugin loader. *In development.* | Paper/Purpur · Velocity · Coolify |
-| **RoyalPixels Events** | Event system for the RoyalPixels network, including the Zone Royal free-for-all mode. | Paper |
 
 ## `git log --oneline`
 
