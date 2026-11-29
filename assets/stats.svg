@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title desc">
   <title id="title">ItsJxsper's GitHub Stats</title>
-  <desc id="desc">1,294 contributions in 2026, 452 in 2025, 1,754 all-time, including private contributions.</desc>
+  <desc id="desc">1,305 contributions in 2026, 452 in 2025, 1,765 all-time, including private contributions.</desc>
   <style>
     text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
     .title { font-size: 18px; font-weight: 600; fill: #E2733A; }
@@ -17,7 +17,7 @@
     <g transform="translate(25 66)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A3B565"/>
       <text x="16" class="label">Contributions 2026</text>
-      <text x="182" class="value">1,294</text>
+      <text x="182" class="value">1,305</text>
     </g>
     <g transform="translate(25 90)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A3B565"/>
@@ -27,12 +27,12 @@
     <g transform="translate(25 114)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A3B565"/>
       <text x="16" class="label">All-time since 2022</text>
-      <text x="182" class="value">1,754</text>
+      <text x="182" class="value">1,765</text>
     </g>
     <g transform="translate(25 138)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A3B565"/>
       <text x="16" class="label">Streak now / best</text>
-      <text x="182" class="value">3 / 6 days</text>
+      <text x="182" class="value">5 / 6 days</text>
     </g>
     <g transform="translate(25 162)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A3B565"/>
@@ -41,7 +41,7 @@
     </g>
   </g>
   <g>
-    <text x="394" y="62" class="big">1,294</text>
+    <text x="394" y="62" class="big">1,305</text>
     <text x="394" y="80" class="sub">contributions in 2026</text>
     <line x1="318" y1="166.5" x2="470" y2="166.5" stroke="#3D3027"/>
       <rect x="319.8" y="160" width="9.0" height="6" rx="1.5" fill="#E2733A" opacity="0.55"><title>2025-12: 65</title></rect>
@@ -66,8 +66,8 @@
       <text x="438.3" y="178" class="month">S</text>
       <rect x="446.5" y="114" width="9.0" height="52" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-10: 574</title></rect>
       <text x="451.0" y="178" class="month">O</text>
-      <rect x="459.2" y="136" width="9.0" height="30" rx="1.5" fill="#E2733A" opacity="1"><title>2026-11: 334</title></rect>
+      <rect x="459.2" y="135" width="9.0" height="31" rx="1.5" fill="#E2733A" opacity="1"><title>2026-11: 345</title></rect>
       <text x="463.7" y="178" class="month">N</text>
   </g>
-  <text x="25" y="184" class="foot">incl. private contributions · updated 2026-11-28</text>
+  <text x="25" y="184" class="foot">incl. private contributions · updated 2026-11-29</text>
 </svg>
