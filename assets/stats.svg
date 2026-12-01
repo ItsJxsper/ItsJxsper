@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="title desc">
   <title id="title">ItsJxsper's GitHub Stats</title>
-  <desc id="desc">1,305 contributions in 2026, 452 in 2025, 1,765 all-time, including private contributions.</desc>
+  <desc id="desc">1,316 contributions in 2026, 452 in 2025, 1,776 all-time, including private contributions.</desc>
   <style>
     text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
     .title { font-size: 18px; font-weight: 600; fill: #E2733A; }
@@ -17,7 +17,7 @@
     <g transform="translate(25 66)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A3B565"/>
       <text x="16" class="label">Contributions 2026</text>
-      <text x="182" class="value">1,305</text>
+      <text x="182" class="value">1,316</text>
     </g>
     <g transform="translate(25 90)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A3B565"/>
@@ -27,12 +27,12 @@
     <g transform="translate(25 114)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A3B565"/>
       <text x="16" class="label">All-time since 2022</text>
-      <text x="182" class="value">1,765</text>
+      <text x="182" class="value">1,776</text>
     </g>
     <g transform="translate(25 138)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A3B565"/>
       <text x="16" class="label">Streak now / best</text>
-      <text x="182" class="value">5 / 6 days</text>
+      <text x="182" class="value">1 / 6 days</text>
     </g>
     <g transform="translate(25 162)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A3B565"/>
@@ -41,33 +41,33 @@
     </g>
   </g>
   <g>
-    <text x="394" y="62" class="big">1,305</text>
+    <text x="394" y="62" class="big">1,316</text>
     <text x="394" y="80" class="sub">contributions in 2026</text>
     <line x1="318" y1="166.5" x2="470" y2="166.5" stroke="#3D3027"/>
-      <rect x="319.8" y="160" width="9.0" height="6" rx="1.5" fill="#E2733A" opacity="0.55"><title>2025-12: 65</title></rect>
-      <text x="324.3" y="178" class="month">D</text>
-      <rect x="332.5" y="164" width="9.0" height="2" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-01: 1</title></rect>
-      <text x="337.0" y="178" class="month">J</text>
-      <rect x="345.2" y="164" width="9.0" height="2" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-02: 2</title></rect>
-      <text x="349.7" y="178" class="month">F</text>
-      <rect x="357.8" y="159" width="9.0" height="7" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-03: 80</title></rect>
-      <text x="362.3" y="178" class="month">M</text>
-      <rect x="370.5" y="163" width="9.0" height="3" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-04: 31</title></rect>
-      <text x="375.0" y="178" class="month">A</text>
-      <rect x="383.2" y="164" width="9.0" height="2" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-05: 18</title></rect>
-      <text x="387.7" y="178" class="month">M</text>
-      <rect x="395.8" y="164" width="9.0" height="2" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-06: 23</title></rect>
+      <rect x="319.8" y="164" width="9.0" height="2" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-01: 1</title></rect>
+      <text x="324.3" y="178" class="month">J</text>
+      <rect x="332.5" y="164" width="9.0" height="2" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-02: 2</title></rect>
+      <text x="337.0" y="178" class="month">F</text>
+      <rect x="345.2" y="159" width="9.0" height="7" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-03: 80</title></rect>
+      <text x="349.7" y="178" class="month">M</text>
+      <rect x="357.8" y="163" width="9.0" height="3" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-04: 31</title></rect>
+      <text x="362.3" y="178" class="month">A</text>
+      <rect x="370.5" y="164" width="9.0" height="2" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-05: 18</title></rect>
+      <text x="375.0" y="178" class="month">M</text>
+      <rect x="383.2" y="164" width="9.0" height="2" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-06: 23</title></rect>
+      <text x="387.7" y="178" class="month">J</text>
+      <rect x="395.8" y="156" width="9.0" height="10" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-07: 108</title></rect>
       <text x="400.3" y="178" class="month">J</text>
-      <rect x="408.5" y="156" width="9.0" height="10" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-07: 108</title></rect>
-      <text x="413.0" y="178" class="month">J</text>
-      <rect x="421.2" y="158" width="9.0" height="8" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-08: 92</title></rect>
-      <text x="425.7" y="178" class="month">A</text>
-      <rect x="433.8" y="163" width="9.0" height="3" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-09: 31</title></rect>
-      <text x="438.3" y="178" class="month">S</text>
-      <rect x="446.5" y="114" width="9.0" height="52" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-10: 574</title></rect>
-      <text x="451.0" y="178" class="month">O</text>
-      <rect x="459.2" y="135" width="9.0" height="31" rx="1.5" fill="#E2733A" opacity="1"><title>2026-11: 345</title></rect>
-      <text x="463.7" y="178" class="month">N</text>
+      <rect x="408.5" y="158" width="9.0" height="8" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-08: 92</title></rect>
+      <text x="413.0" y="178" class="month">A</text>
+      <rect x="421.2" y="163" width="9.0" height="3" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-09: 31</title></rect>
+      <text x="425.7" y="178" class="month">S</text>
+      <rect x="433.8" y="114" width="9.0" height="52" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-10: 574</title></rect>
+      <text x="438.3" y="178" class="month">O</text>
+      <rect x="446.5" y="135" width="9.0" height="31" rx="1.5" fill="#E2733A" opacity="0.55"><title>2026-11: 347</title></rect>
+      <text x="451.0" y="178" class="month">N</text>
+      <rect x="459.2" y="164" width="9.0" height="2" rx="1.5" fill="#E2733A" opacity="1"><title>2026-12: 9</title></rect>
+      <text x="463.7" y="178" class="month">D</text>
   </g>
-  <text x="25" y="184" class="foot">incl. private contributions · updated 2026-11-30</text>
+  <text x="25" y="184" class="foot">incl. private contributions · updated 2026-12-01</text>
 </svg>
