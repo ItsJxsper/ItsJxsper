@@ -32,7 +32,7 @@
     <g transform="translate(25 138)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A3B565"/>
       <text x="16" class="label">Streak now / best</text>
-      <text x="182" class="value">1 / 6 days</text>
+      <text x="182" class="value">0 / 6 days</text>
     </g>
     <g transform="translate(25 162)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A3B565"/>
@@ -69,5 +69,5 @@
       <rect x="459.2" y="162" width="9.0" height="4" rx="1.5" fill="#E2733A" opacity="1"><title>2026-12: 49</title></rect>
       <text x="463.7" y="178" class="month">D</text>
   </g>
-  <text x="25" y="184" class="foot">incl. private contributions · updated 2026-12-04</text>
+  <text x="25" y="184" class="foot">incl. private contributions · updated 2026-12-05</text>
 </svg>
